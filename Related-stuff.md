@@ -57,6 +57,10 @@ Even simpler stuff - could be used to create nice little add-ons for Sketch.js (
 - https://github.com/francisrstokes/microcan - another simple JS API for drawing to canvas
 - https://github.com/ticking-clock/responsive-canvas - little function to make a canvas respsonsive by default
 
+### SVG stuff
+
+- https://github.com/riccardoscalco/textures - auto "textures" (creates patterns to attach to elems as styles)
+
 ### Fast maths stuff:
 
 - https://www.npmjs.com/package/js-2dmath - a comprehensive library
