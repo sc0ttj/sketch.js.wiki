@@ -42,6 +42,7 @@ Older than Pointer Events API.. Used by browsers for touch screen smartphones, t
 
 - https://github.com/sc0ttj/awesome-javascript-audio - big list of JS audio stuff
 - https://github.com/rezoner/SoundOnDemand - simple game library for JS games (uses Web Audio API)
+- https://github.com/veltman/loopify - seemless audio looping (even on mobile)
 
 ### Canvas stuff
 
@@ -64,12 +65,13 @@ Even simpler stuff - could be used to create nice little add-ons for Sketch.js (
 
 - https://github.com/riccardoscalco/textures - auto "textures" (creates patterns to attach to elems as styles)
 
-### Fast maths stuff:
+### Maths stuff:
 
 - https://www.npmjs.com/package/js-2dmath - a comprehensive library
 - https://github.com/bcherny/matrix-utilities - tiny, very fast
 - https://www.npmjs.com/package/matrix-reef.js - fast matrix stuff
 - https://github.com/wbrickner/NanoGeoUtil.js - tiny, fast euclidean distance stuff
+- https://gist.github.com/xem/99930986c5333125a13b0ea50600391f - some games maths examples/tips
 
 ### Performance
 
@@ -84,6 +86,9 @@ Fast functions to replace native JS funcs:
 
 - https://github.com/codemix/fast.js - some very fast string functions, among others
 
-### Game libraries & engines
+### Small game libraries & engines
 
 - https://github.com/rezoner/playground - nice little game engine, similar API to Sketch.js, seems dead, needs a fork
+- https://github.com/straker/kontra - A lightweight JavaScript gaming micro-library, optimized for js13kGames
+- https://github.com/mikolalysenko/game-shell - Ready to go JavaScript shell for games or other interactive demos
+- https://js13kgames.github.io/resources/ - LOADS of lightweight JS game resources
