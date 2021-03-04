@@ -37,14 +37,9 @@ Handling "gestures":
 - https://github.com/sc0ttj/component/issues/33 - good list of fast, spring-based animation libraries
 - https://github.com/nextapps-de/fat - "the fastest and most lightweight animation tool" (was faster than GSAP for me 👍 )
 
-### Performance
+### Audio
 
-Caching of animations/functions:
-
-- https://github.com/aduth/memize (0.3kb minified & gzipped and one of the fastest ones around)
-- https://github.com/anywhichway/nano-memoize (0.8kb minified, very fast, based on others but with extra fixes)
-- https://github.com/Lexxus/super-memoize (very fast, based on nano-memoize, plus performance tweaks)
-- https://github.com/luwes/memo (based on fast-memoize, uses shallow obj comparison, not JSON Stringify)
+- https://github.com/sc0ttj/awesome-javascript-audio - big list of JS audio stuff
 
 ### Canvas stuff
 
@@ -67,3 +62,13 @@ Even simpler stuff - could be used to create nice little add-ons for Sketch.js (
 - https://www.npmjs.com/package/js-2dmath - a comprehensive library
 - https://www.npmjs.com/package/matrix-reef.js - fast matrix stuff
 - https://github.com/wbrickner/NanoGeoUtil.js - tiny, fast euclidean distance stuff
+
+### Performance
+
+Caching of animations/functions:
+
+- https://github.com/aduth/memize (0.3kb minified & gzipped and one of the fastest ones around)
+- https://github.com/anywhichway/nano-memoize (0.8kb minified, very fast, based on others but with extra fixes)
+- https://github.com/Lexxus/super-memoize (very fast, based on nano-memoize, plus performance tweaks)
+- https://github.com/luwes/memo (based on fast-memoize, uses shallow obj comparison, not JSON Stringify)
+
