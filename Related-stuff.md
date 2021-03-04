@@ -47,10 +47,10 @@ Older than Pointer Events API.. Used by browsers for touch screen smartphones, t
 
 More lightweight canvas libraries and utils:
 
-https://gist.github.com/akilism/31380d3f097852083649 - cnvs.js.. a very lightweight sketch.js alternative
-https://github.com/drojdjou/squareroot.js - makes "creative coding" easy, webGL, "Unity-like" approach
-https://github.com/luileito/jsketch - use it for drawing/painting apps, with brushes, etc
-https://github.com/ericdrowell/concrete - enables hit detection, layer support and more (6kb)
+- https://gist.github.com/akilism/31380d3f097852083649 - cnvs.js.. a very lightweight sketch.js alternative
+- https://github.com/drojdjou/squareroot.js - makes "creative coding" easy, webGL, "Unity-like" approach
+- https://github.com/luileito/jsketch - use it for drawing/painting apps, with brushes, etc
+- https://github.com/ericdrowell/concrete - enables hit detection, layer support and more (6kb)
 
 Even simpler stuff - could be used to create nice little add-ons for Sketch.js (brush tools, etc):
 
