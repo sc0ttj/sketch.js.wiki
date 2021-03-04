@@ -54,7 +54,7 @@ https://github.com/ericdrowell/concrete - enables hit detection, layer support a
 
 Even simpler stuff - could be used to create nice little add-ons for Sketch.js (brush tools, etc):
 
-- https://github.com/goessner/canvas-area - custom "controller" for canvas (allows pan, zoom, etc, like a Blender viewport)
+- https://github.com/goessner/canvas-area - custom "controller" for canvas (pan, zoom (etc) whole canvas)
 - https://github.com/franciscop/faster - simple JS API for drawing to canvas
 - https://github.com/francisrstokes/microcan - another simple JS API for drawing to canvas
 - https://github.com/ticking-clock/responsive-canvas - little function to make a canvas respsonsive by default
