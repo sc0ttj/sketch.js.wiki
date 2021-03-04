@@ -34,12 +34,14 @@ Older than Pointer Events API.. Used by browsers for touch screen smartphones, t
 
 ### Animation
 
-- https://github.com/sc0ttj/component/issues/33 - good list of fast, spring-based animation libraries
+- https://github.com/sc0ttj/component/issues/33 - good list of fast, _spring-based_ animation libraries
 - https://github.com/nextapps-de/fat - "the fastest and most lightweight animation tool" (was faster than GSAP for me 👍 )
+- https://github.com/rezoner/ease - simple easings API (also see [this gist](https://gist.github.com/rezoner/713615dabedb59a15470) for just the functions) 
 
 ### Audio
 
 - https://github.com/sc0ttj/awesome-javascript-audio - big list of JS audio stuff
+- https://github.com/rezoner/SoundOnDemand - simple game library for JS games (uses Web Audio API)
 
 ### Canvas stuff
 
@@ -56,6 +58,7 @@ Even simpler stuff - could be used to create nice little add-ons for Sketch.js (
 - https://github.com/franciscop/faster - simple JS API for drawing to canvas
 - https://github.com/francisrstokes/microcan - another simple JS API for drawing to canvas
 - https://github.com/ticking-clock/responsive-canvas - little function to make a canvas respsonsive by default
+- https://github.com/rezoner/CanvasQuery - used by playground.js (see "Game libraries" section) under the hood for rendering
 
 ### SVG stuff
 
@@ -76,4 +79,8 @@ Caching of animations/functions:
 - https://github.com/anywhichway/nano-memoize (0.8kb minified, very fast, based on others but with extra fixes)
 - https://github.com/Lexxus/super-memoize (very fast, based on nano-memoize, plus performance tweaks)
 - https://github.com/luwes/memo (based on fast-memoize, uses shallow obj comparison, not JSON Stringify)
+- https://github.com/codemix/fast.js - some very fast functions to replace native JS funcs 
 
+### Game libraries & engines
+
+- https://github.com/rezoner/playground - nice little game engine, similar API to Sketch.js
