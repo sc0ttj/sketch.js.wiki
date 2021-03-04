@@ -79,8 +79,11 @@ Caching of animations/functions:
 - https://github.com/anywhichway/nano-memoize (0.8kb minified, very fast, based on others but with extra fixes)
 - https://github.com/Lexxus/super-memoize (very fast, based on nano-memoize, plus performance tweaks)
 - https://github.com/luwes/memo (based on fast-memoize, uses shallow obj comparison, not JSON Stringify)
-- https://github.com/codemix/fast.js - some very fast functions to replace native JS funcs 
+
+Fast functions to replace native JS funcs: 
+
+- https://github.com/codemix/fast.js - some very fast string functions, among others
 
 ### Game libraries & engines
 
-- https://github.com/rezoner/playground - nice little game engine, similar API to Sketch.js
+- https://github.com/rezoner/playground - nice little game engine, similar API to Sketch.js, seems dead, needs a fork
