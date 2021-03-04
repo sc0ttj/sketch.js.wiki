@@ -23,6 +23,10 @@ Older than Pointer Events API.. Used by browsers for touch screen smartphones, t
 - https://medium.com/@auchenberg/detecting-multi-touch-trackpad-gestures-in-javascript-a2505babb10e
 - https://dev.to/danburzo/pinch-me-i-m-zooming-gestures-in-the-dom-a0e (detect "Gestures" using JS)
 
+### Game development in JS
+
+- https://github.com/gamedev-js/gamedev-js - stuff this guy uses, a write-up
+
 ## JS libraries 
 
 ### Touch and Pointer Event libraries
@@ -72,6 +76,8 @@ Even simpler stuff - could be used to create nice little add-ons for Sketch.js (
 ### Maths stuff:
 
 - https://www.npmjs.com/package/js-2dmath - a comprehensive library
+- https://github.com/gamedev-js/vmath - maths library for games
+
 - https://github.com/bcherny/matrix-utilities - tiny, very fast
 - https://www.npmjs.com/package/matrix-reef.js - fast matrix stuff
 - https://github.com/wbrickner/NanoGeoUtil.js - tiny, fast euclidean distance stuff
@@ -95,3 +101,4 @@ Fast functions to replace native JS funcs:
 - https://github.com/straker/kontra - A lightweight JavaScript gaming micro-library, optimized for js13kGames
 - https://github.com/mikolalysenko/game-shell - Ready to go JavaScript shell for games or other interactive demos
 - https://js13kgames.github.io/resources/ - LOADS of lightweight JS game resources
+
