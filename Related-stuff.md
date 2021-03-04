@@ -32,6 +32,10 @@ Older than Pointer Events API.. Used by browsers for touch screen smartphones, t
 - https://github.com/stuyam/pressure - handle `Force Touch`, `3D Touch`, `Pointer Pressure` APIs (some trackpads)
 - https://gist.github.com/oslego/7265412 - return all elems under cursor (`document.elementsFromPoint()` ponyfill)
 
+### Keyboard events
+
+- https://github.com/madrobby/keymaster - easy support for keyboard shortcuts ("hotkeys")
+
 ### Animation
 
 - https://github.com/sc0ttj/component/issues/33 - good list of fast, _spring-based_ animation libraries
