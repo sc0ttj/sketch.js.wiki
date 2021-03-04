@@ -21,7 +21,7 @@ Older than Pointer Events API.. Used by browsers for touch screen smartphones, t
 ### Handling "gestures":
 
 - https://medium.com/@auchenberg/detecting-multi-touch-trackpad-gestures-in-javascript-a2505babb10e
-- https://dev.to/danburzo/pinch-me-i-m-zooming-gestures-in-the-dom-a0e (how to detect "Gestures" using various JS APIs)
+- https://dev.to/danburzo/pinch-me-i-m-zooming-gestures-in-the-dom-a0e (detect "Gestures" using JS)
 
 ## JS libraries 
 
