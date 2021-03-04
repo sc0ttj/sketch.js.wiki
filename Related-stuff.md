@@ -88,7 +88,6 @@ Fast functions to replace native JS funcs:
 
 ### Small game libraries & engines
 
-- https://github.com/rezoner/playground - nice little game engine, similar API to Sketch.js, seems dead, needs a fork
 - https://github.com/straker/kontra - A lightweight JavaScript gaming micro-library, optimized for js13kGames
 - https://github.com/mikolalysenko/game-shell - Ready to go JavaScript shell for games or other interactive demos
 - https://js13kgames.github.io/resources/ - LOADS of lightweight JS game resources
