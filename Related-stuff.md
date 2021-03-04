@@ -1,0 +1,67 @@
+Here's a small collection of related guides, libraries and tools, which might play nice with `Sketch.js`:
+
+## Guides
+
+### Pointer events
+
+This fairly new API can handle mouse, trackpad, touchscreen (finger and pen), etc... and it supports pressure sensitivity (pens for drawing tablets, etc).
+
+- https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events (in JS)
+- https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events (in CSS)
+
+### Touch events
+
+Older than Pointer Events API.. Used by browsers for touch screen smartphones, tablets etc.
+
+- https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent
+- https://developer.mozilla.org/en-US/docs/Web/API/Touch_events/Using_Touch_Events
+- https://developer.mozilla.org/en-US/docs/Web/API/Touch_events/Multi-touch_interaction
+- https://developer.mozilla.org/en-US/docs/Web/API/Touch_events/Supporting_both_TouchEvent_and_MouseEvent
+
+- https://medium.com/@auchenberg/detecting-multi-touch-trackpad-gestures-in-javascript-a2505babb10e
+- https://dev.to/danburzo/pinch-me-i-m-zooming-gestures-in-the-dom-a0e (how to detect "Gestures" using various JS APIs)
+
+## JS libraries 
+
+### Touch and Pointer Event libraries
+
+- https://github.com/pukhalski/tap - easy unified handling of user interactions such as mouse, touch and pointer events
+- https://github.com/d4nyll/lethargy - distinguish between scroll events initiated by the user, and those by inertial scrolling
+- https://github.com/stuyam/pressure - for handling `Force Touch`, `3D Touch`, and `Pointer Pressure` APIs (only supported by some devices)
+- https://gist.github.com/oslego/7265412 - returns list of all elements under the cursor (ponyfill of `document.elementsFromPoint()`)
+
+### Animation
+
+- https://github.com/sc0ttj/component/issues/33 - good list of fast, spring-based animation libraries
+- https://github.com/nextapps-de/fat - "the fastest and most lightweight animation tool" (was faster than GSAP for me 👍 )
+
+### Performance
+
+Caching of animations/functions:
+
+- https://github.com/aduth/memize (0.3kb minified & gzipped and one of the fastest ones around)
+- https://github.com/anywhichway/nano-memoize (0.8kb minified, very fast, based on others but with extra fixes)
+- https://github.com/Lexxus/super-memoize (very fast, based on nano-memoize, plus performance tweaks)
+- https://github.com/luwes/memo (based on fast-memoize, uses shallow obj comparison, not JSON Stringify)
+
+### Canvas stuff
+
+More lightweight canvas libraries and utils:
+
+https://gist.github.com/akilism/31380d3f097852083649 - cnvs.js.. a very lightweight sketch.js alternative
+https://github.com/drojdjou/squareroot.js - makes "creative coding" easy, webGL, "Unity-like" approach
+https://github.com/luileito/jsketch - use it for drawing/painting apps, with brushes, etc
+https://github.com/ericdrowell/concrete - enables hit detection, layer support and more (6kb)
+
+Even simpler stuff - could be used to create nice little add-ons for Sketch.js (brush tools, etc):
+
+- https://github.com/goessner/canvas-area - custom "controller" for canvas (allows pan, zoom, etc, like a Blender viewport)
+- https://github.com/franciscop/faster - simple JS API for drawing to canvas
+- https://github.com/francisrstokes/microcan - another simple JS API for drawing to canvas
+- https://github.com/ticking-clock/responsive-canvas - little function to make a canvas respsonsive by default
+
+### Fast maths stuff:
+
+- https://www.npmjs.com/package/js-2dmath - a comprehensive library
+- https://www.npmjs.com/package/matrix-reef.js - fast matrix stuff
+- https://github.com/wbrickner/NanoGeoUtil.js - tiny, fast euclidean distance stuff
