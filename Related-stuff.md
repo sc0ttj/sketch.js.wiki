@@ -60,6 +60,7 @@ Even simpler stuff - could be used to create nice little add-ons for Sketch.js (
 ### Fast maths stuff:
 
 - https://www.npmjs.com/package/js-2dmath - a comprehensive library
+- https://github.com/bcherny/matrix-utilities - tiny, very fast
 - https://www.npmjs.com/package/matrix-reef.js - fast matrix stuff
 - https://github.com/wbrickner/NanoGeoUtil.js - tiny, fast euclidean distance stuff
 
