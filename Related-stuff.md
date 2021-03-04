@@ -29,7 +29,7 @@ Older than Pointer Events API.. Used by browsers for touch screen smartphones, t
 
 - https://github.com/pukhalski/tap - easy unified handling of user interactions such as mouse, touch and pointer events
 - https://github.com/d4nyll/lethargy - distinguish between scroll events initiated by the user, and those by inertial scrolling
-- https://github.com/stuyam/pressure - for handling `Force Touch`, `3D Touch`, and `Pointer Pressure` APIs (only supported by some devices)
+- https://github.com/stuyam/pressure - handle `Force Touch`, `3D Touch`, `Pointer Pressure` APIs (some trackpads)
 - https://gist.github.com/oslego/7265412 - returns list of all elements under the cursor (ponyfill of `document.elementsFromPoint()`)
 
 ### Animation
