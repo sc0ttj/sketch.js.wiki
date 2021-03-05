@@ -46,6 +46,7 @@ Older than Pointer Events API.. Used by browsers for touch screen smartphones, t
 - https://github.com/nextapps-de/fat - "the fastest and most lightweight animation tool" (was faster than GSAP for me 👍 )
 - https://github.com/rezoner/ease - simple easings API (also see [this gist](https://gist.github.com/rezoner/713615dabedb59a15470) for just the functions) 
 - https://github.com/robinweser/small-color - a tiny color conversion and manipulation library
+- https://github.com/devrafalko/matrixDecoder - more accurate `.getBoundingRectClient()`, takes into account 3d transforms
 
 ### Audio
 
