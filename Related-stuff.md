@@ -60,9 +60,10 @@ Older than Pointer Events API.. Used by browsers for touch screen smartphones, t
 
 ### Canvas stuff
 
-Other lightweight canvas libraries:
+Other canvas libraries:
 
 - https://github.com/mattdesl/canvas-sketch - creative coding tool
+- https://github.com/kevinroast/phoria.js - 3d canvas library
 - https://github.com/drojdjou/squareroot.js - makes "creative coding" easy, webGL, "Unity-like" approach
 - https://github.com/luileito/jsketch - use it for drawing/painting apps, with brushes, etc
 - https://github.com/ericdrowell/concrete - enables hit detection, layer support and more (6kb)
