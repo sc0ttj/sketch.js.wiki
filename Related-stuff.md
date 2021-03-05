@@ -78,7 +78,7 @@ Even simpler stuff - could be used to create nice little add-ons for Sketch.js (
 
 - https://www.npmjs.com/package/js-2dmath - a comprehensive library
 - https://github.com/gamedev-js/vmath - maths library for games
-
+- https://github.com/likerRr/mathf-js - port of Unit3Ds maths library (incs only the functions JS doesnt have) 
 - https://github.com/bcherny/matrix-utilities - tiny, very fast
 - https://www.npmjs.com/package/matrix-reef.js - fast matrix stuff
 - https://github.com/wbrickner/NanoGeoUtil.js - tiny, fast euclidean distance stuff
