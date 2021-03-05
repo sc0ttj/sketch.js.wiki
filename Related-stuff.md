@@ -36,6 +36,10 @@ Older than Pointer Events API.. Used by browsers for touch screen smartphones, t
 - https://github.com/stuyam/pressure - handle `Force Touch`, `3D Touch`, `Pointer Pressure` APIs (some trackpads)
 - https://gist.github.com/oslego/7265412 - return all elems under cursor (`document.elementsFromPoint()` ponyfill)
 
+### `window` Events
+
+- https://github.com/Financial-Times/o-viewport - debounced window events
+
 ### Keyboard events
 
 - https://github.com/madrobby/keymaster - easy support for keyboard shortcuts ("hotkeys")
