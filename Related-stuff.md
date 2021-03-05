@@ -55,9 +55,9 @@ Older than Pointer Events API.. Used by browsers for touch screen smartphones, t
 
 ### Canvas stuff
 
-More lightweight canvas libraries and utils:
+Other lightweight canvas libraries:
 
-- https://gist.github.com/akilism/31380d3f097852083649 - cnvs.js.. a very lightweight sketch.js alternative
+- https://github.com/mattdesl/canvas-sketch - creative coding tool
 - https://github.com/drojdjou/squareroot.js - makes "creative coding" easy, webGL, "Unity-like" approach
 - https://github.com/luileito/jsketch - use it for drawing/painting apps, with brushes, etc
 - https://github.com/ericdrowell/concrete - enables hit detection, layer support and more (6kb)
@@ -68,7 +68,7 @@ Even simpler stuff - could be used to create nice little add-ons for Sketch.js (
 - https://github.com/franciscop/faster - simple JS API for drawing to canvas
 - https://github.com/francisrstokes/microcan - another simple JS API for drawing to canvas
 - https://github.com/ticking-clock/responsive-canvas - little function to make a canvas respsonsive by default
-- https://github.com/rezoner/CanvasQuery - used by playground.js (see "Game libraries" section) under the hood for rendering
+- https://gist.github.com/akilism/31380d3f097852083649 - cnvs.js.. a very lightweight canvas re-rendering thing
 
 ### SVG stuff
 
@@ -78,7 +78,9 @@ Even simpler stuff - could be used to create nice little add-ons for Sketch.js (
 
 - https://www.npmjs.com/package/js-2dmath - a comprehensive library
 - https://github.com/gamedev-js/vmath - maths library for games
+- https://github.com/Jam3/math-as-code/ - code examples for various things
 - https://github.com/likerRr/mathf-js - port of Unit3Ds maths library (incs only the functions JS doesnt have) 
+- https://github.com/francisrstokes/vec-la-fp - tiny functional 2d linear algebra matrix stuff
 - https://github.com/bcherny/matrix-utilities - tiny, very fast
 - https://www.npmjs.com/package/matrix-reef.js - fast matrix stuff
 - https://github.com/wbrickner/NanoGeoUtil.js - tiny, fast euclidean distance stuff
